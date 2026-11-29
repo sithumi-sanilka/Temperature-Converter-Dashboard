@@ -9,6 +9,12 @@ interactive user interface.
 
 ---
 
+## Project Demonstration
+
+[Watch the Demonstration Video](demo/demonstration.mp4)
+
+---
+
 ## Project Overview
 
 The objective of this project is to develop a
@@ -101,12 +107,6 @@ temperature unit.
 
 Temperatures below absolute zero are rejected
 to prevent physically invalid results.
-
----
-
-## Project Demonstration
-
-[Watch the Demonstration Video](demo/demonstration.mp4)
 
 ---
 
