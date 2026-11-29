@@ -9,12 +9,6 @@ interactive user interface.
 
 ---
 
-## Project Demonstration
-
-[Watch the Demonstration Video](demo/demonstration.mp4)
-
----
-
 ## Project Overview
 
 The objective of this project is to develop a
@@ -110,3 +104,8 @@ to prevent physically invalid results.
 
 ---
 
+## Project Demonstration
+
+[Watch the Demonstration Video](demo/demonstration.mp4)
+
+---
