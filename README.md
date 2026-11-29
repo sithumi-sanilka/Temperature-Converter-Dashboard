@@ -103,9 +103,3 @@ Temperatures below absolute zero are rejected
 to prevent physically invalid results.
 
 ---
-
-## Project Demonstration
-
-[Watch the Demonstration Video](demo/demonstration.mp4)
-
----
