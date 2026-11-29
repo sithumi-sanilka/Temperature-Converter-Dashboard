@@ -29,7 +29,8 @@ of previous conversions.
 - Celsius, Fahrenheit, and Kelvin support
 - Interactive temperature unit selection
 - Temperature indicator
-- Conversion history with timestamps
+- Conversion history
+- Input validation
 
 ---
 
