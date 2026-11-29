@@ -72,15 +72,11 @@ monitoring, debugging, and verification.
 
 ### Temperature Indicator
 
-![Temperature Indicator](screenshots/temperature-indicator.png)
+![Temperature Indicator](screenshots/temperature_indicator.png)
 
 ### Conversion History
 
-![Conversion History](screenshots/conversion-history.png)
-
-### Node-RED Flow
-
-![Node-RED Flow](screenshots/node-red-flow.png)
+![Conversion History](screenshots/conversion_history.png)
 
 ### Input Validation
 
