@@ -41,13 +41,8 @@ The system consists of three main Node-RED nodes:
 - Function Node
 - Debug Node
 
-```mermaid
-flowchart LR
-    A[Dashboard UI] -->|Temperature and Unit| B[Conversion Logic]
-    B -->|Converted Results| A
-    B --> C[Debug Node]
-    A --> D[Browser LocalStorage]
-```
+![System Architecture](system_architecture.png)
+
 
 ### UI Template Node
 
