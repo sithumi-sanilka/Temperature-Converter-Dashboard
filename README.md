@@ -88,8 +88,7 @@ monitoring, debugging, and verification.
 ## Temperature Conversion Logic
 
 The system uses Celsius as an intermediate
-temperature unit to simplify the conversion
-process.
+temperature unit.
 
 ### Supported Conversion Formulas
 
