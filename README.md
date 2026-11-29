@@ -80,7 +80,7 @@ monitoring, debugging, and verification.
 
 ### Input Validation
 
-![Input Validation](screenshots/input-validation.png)
+![Input Validation](screenshots/input_validation.png)
 
 ---
 
